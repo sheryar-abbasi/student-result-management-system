@@ -48,6 +48,10 @@ Grade: B
 
 Status: Pass
 
+## Program Output
+
+![Student Result Management System Output](output.png)
+
 ## How to Run
 
 Compile the program:
